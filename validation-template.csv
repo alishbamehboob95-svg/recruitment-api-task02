@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"Application created (APPLICATION-0025)","Application created (APPLICATION-0025)",PASS,evidence.png
+T02,Missing or empty input,"Missing required input field.","Missing required input field.",PASS,evidence.png
+T03,Constraint violation,"Access Denied: viewer cannot change status.","Access Denied: viewer cannot change status.",PASS,evidence.png
